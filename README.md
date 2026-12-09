@@ -1,7 +1,5 @@
 # -Linear-models
 
-Linear models
-Days 1–5
 1: Simple Linear Regression
 
 2: Multiple Linear Regression
